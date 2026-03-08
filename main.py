@@ -1,5 +1,4 @@
 import os
-import pandas as pd
 from data import BinanceDataFetcher
 from indicators import SignalGenerator
 from backtest import Backtester

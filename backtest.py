@@ -1,6 +1,5 @@
 import pandas as pd
 import numpy as np
-import time
 
 class Backtester:
     def __init__(self, df: pd.DataFrame, start_capital: float = 10000.0, fee: float = 0.001, slippage: float = 0.0005):

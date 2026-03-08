@@ -51,12 +51,3 @@ This project is a production-ready, scalable Python software for backtesting spo
 ---
 
 For questions or improvements, see the code comments and modular structure.
-
-# My study:-
-
-README.md - completed
-visualize.py -
-main.py -
-indicators.py - completed
-data.py - completed
-backtest.py -

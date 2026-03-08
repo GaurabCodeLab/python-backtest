@@ -1,6 +1,6 @@
 import pandas as pd
 from binance.client import Client
-from datetime import datetime, timedelta
+from datetime import timedelta
 import time
 
 class BinanceDataFetcher:
