@@ -24,7 +24,6 @@ class BinanceDataFetcher:
                 batch_end.strftime('%Y-%m-%d %H:%M:%S'),
                 limit=limit
             )
-            print(batch_klines)
             klines.extend(batch_klines)
             if batch_end>=end_time:
                 break

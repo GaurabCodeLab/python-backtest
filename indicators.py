@@ -21,4 +21,4 @@ class SignalGenerator:
             (self.df['ema9'] < self.df['ema20']) &
             (self.df['ema9'].shift(1) >= self.df['ema20'].shift(1))
         )
-        return self.df[['open_time', 'close', 'buy_signal', 'sell_signal', "volume"]]
+        return self.df[['open_time', 'close',"ema9", "ema20", "ema200", 'buy_signal', 'sell_signal', "volume"]]

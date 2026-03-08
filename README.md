@@ -57,6 +57,6 @@ For questions or improvements, see the code comments and modular structure.
 README.md - completed
 visualize.py -
 main.py -
-indicators.py -
-data.py -
+indicators.py - completed
+data.py - completed
 backtest.py -
